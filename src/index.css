@@ -4,89 +4,49 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 30 20% 8%;
+    --foreground: 40 60% 92%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 25 25% 12%;
+    --card-foreground: 40 60% 92%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 25 25% 12%;
+    --popover-foreground: 40 60% 92%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 42 85% 52%;
+    --primary-foreground: 25 30% 10%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 345 50% 28%;
+    --secondary-foreground: 40 60% 92%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 25 20% 18%;
+    --muted-foreground: 35 30% 60%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 345 55% 35%;
+    --accent-foreground: 40 60% 92%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 40 60% 92%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 35 30% 22%;
+    --input: 35 30% 22%;
+    --ring: 42 85% 52%;
 
-    --radius: 0.5rem;
+    --radius: 0.25rem;
 
-    --sidebar-background: 0 0% 98%;
+    --gold: #d4a017;
+    --crimson: #8b1a2f;
+    --cream: #f5e6c8;
+    --dark: #1a120a;
 
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
-
-  .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 25 25% 12%;
+    --sidebar-foreground: 40 60% 92%;
+    --sidebar-primary: 42 85% 52%;
+    --sidebar-primary-foreground: 25 30% 10%;
+    --sidebar-accent: 345 50% 28%;
+    --sidebar-accent-foreground: 40 60% 92%;
+    --sidebar-border: 35 30% 22%;
+    --sidebar-ring: 42 85% 52%;
   }
 }
 
@@ -95,7 +55,193 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground;
+    font-family: "Golos Text", sans-serif;
+    background-color: #1a120a;
+    color: #f5e6c8;
   }
+}
+
+/* Ornament pattern background */
+.folk-bg {
+  background-color: #1a120a;
+  background-image:
+    radial-gradient(
+      ellipse at 20% 20%,
+      rgba(139, 26, 47, 0.15) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 80% 80%,
+      rgba(212, 160, 23, 0.08) 0%,
+      transparent 50%
+    );
+}
+
+.folk-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4A017' fill-opacity='0.06'%3E%3Cpath d='M30 5 L35 15 L45 15 L37 22 L40 33 L30 27 L20 33 L23 22 L15 15 L25 15 Z'/%3E%3Ccircle cx='30' cy='55' r='3'/%3E%3Ccircle cx='5' cy='30' r='3'/%3E%3Ccircle cx='55' cy='30' r='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Decorative border */
+.folk-border {
+  border: 2px solid #d4a017;
+  box-shadow:
+    0 0 0 4px rgba(212, 160, 23, 0.1),
+    inset 0 0 0 1px rgba(212, 160, 23, 0.2);
+}
+
+/* Section divider ornament */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d4a017, transparent);
+  max-width: 200px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a120a;
+}
+::-webkit-scrollbar-thumb {
+  background: #8b1a2f;
+  border-radius: 3px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatGently {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-float {
+  animation: floatGently 4s ease-in-out infinite;
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, #d4a017, #f5c842, #d4a017, #f5c842);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+.folk-card {
+  background: linear-gradient(
+    135deg,
+    rgba(139, 26, 47, 0.15) 0%,
+    rgba(26, 18, 10, 0.9) 100%
+  );
+  border: 1px solid rgba(212, 160, 23, 0.3);
+  transition: all 0.3s ease;
+}
+
+.folk-card:hover {
+  border-color: rgba(212, 160, 23, 0.7);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(139, 26, 47, 0.3);
+}
+
+.btn-folk {
+  background: linear-gradient(135deg, #8b1a2f, #c42040);
+  border: 1px solid #d4a017;
+  color: #f5e6c8;
+  font-family: "Cormorant", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 14px 36px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-folk::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(212, 160, 23, 0.2), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.btn-folk:hover::before {
+  opacity: 1;
+}
+
+.btn-folk:hover {
+  box-shadow:
+    0 8px 30px rgba(139, 26, 47, 0.5),
+    0 0 20px rgba(212, 160, 23, 0.2);
+  transform: translateY(-2px);
+}
+
+.nav-link {
+  font-family: "Golos Text", sans-serif;
+  color: rgba(245, 230, 200, 0.75);
+  transition: color 0.2s;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav-link:hover {
+  color: #d4a017;
+}
+
+.section-title {
+  font-family: "Cormorant", serif;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #f5e6c8;
+}
+
+.gold-text {
+  color: #d4a017;
 }
